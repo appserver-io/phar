@@ -44,6 +44,13 @@ class CreateCommand implements Command
     const COMMAND = 'create';
 
     /**
+     * The command receiver.
+     *
+     * @var \AppserverIo\Phar\Receiver
+     */
+    protected $receiver;
+
+    /**
      * Initializes the command with the receiver instance.
      *
      * @param \AppserverIo\Phar\Receiver $receiver The command receiver

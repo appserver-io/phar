@@ -33,7 +33,7 @@ namespace AppserverIo\Phar;
  * @link      http://github.com/appserver-io/phar
  * @link      http://www.appserver.io
  */
-class CreateReceiverTest extends \PHPUnit_Framework_TestCase
+class CreateReceiverTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -62,7 +62,7 @@ class CreateReceiverTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->createReveiver = new CreateReceiver(CreateReceiverTest::NAME, CreateReceiverTest::DIRECTORY);
     }

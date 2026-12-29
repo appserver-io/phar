@@ -5,11 +5,11 @@
 	"homepage" : "https://github.com/appserver-io/phar",
 	"license" : "OSL-3.0",
 	"require" : {
-		"php" : ">=5.3.0",
-		"nategood/commando" : "*"
+		"php" : ">=8.2",
+		"nategood/commando" : "^1.0"
 	},
 	"require-dev" : {
-		"appserver-io/build" : "~1.0"
+		"phpunit/phpunit" : "^10.5"
 	},
 	"bin" : [
 		"bin/phar"
